@@ -1,0 +1,45 @@
+
+  print("ingrese velocidad");
+  double? vel=double.parse(stdin.readLineSync()!);
+  print("ingrese tiempo");
+  double? tiem= double.parse(stdin.readLineSync()!);
+  print("la distancia es: ${distancia(vel, tiem)}");
+
+  // ejercicio dos
+  print("ingrese nombre:");
+  String? name = stdin.readLineSync();
+  print("ingrese horas trabajadas");
+  int? horas = int.parse(stdin.readLineSync()!);
+  print("ingrese tarifa por hora");
+  double? tarifa=double.parse(stdin.readLineSync()!);
+
+  print("el nombre es: $name el total es: ${total(horas, tarifa)}");
+
+  // ejercicio 3
+print("digite el lado A:");
+  double? A= double.parse(stdin.readLineSync()!);
+  print("digite el lado B:");
+  double? B =double.parse(stdin.readLineSync()!);
+  
+  print("la hipotenusa es: ${hipotenusa(A, B)} ");
+
+  // ejercicio 4
+   print("ingrese grados °C ");
+  int? C =int.parse(stdin.readLineSync()!);
+  print("la temperatura es: ${grados(C)}°F");
+
+  // ejercicio 5
+    int a = 1;
+  int b = 1;
+  int sig = 0;
+
+  print(a);
+  print(b);
+
+  while (a + b <= 100) {
+    sig = a + b;
+    print(sig);
+
+    a = b;
+    b = sig;
+  }  
